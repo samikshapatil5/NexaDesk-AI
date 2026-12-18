@@ -1,0 +1,1297 @@
+text,category,priority,sentiment,group
+Invoice shows an unexpected fee. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-0
+"Invoice shows an unexpected fee. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-0
+Invoice shows an unexpected fee. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-0
+"Invoice shows an unexpected fee. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-0
+Invoice shows an unexpected fee. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-0
+"Invoice shows an unexpected fee. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-0
+Invoice shows an unexpected fee. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-0
+Invoice shows an unexpected fee. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-0
+Invoice shows an unexpected fee. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-0
+Invoice shows an unexpected fee. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-0
+Invoice shows an unexpected fee. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-0
+Invoice shows an unexpected fee. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-0
+Invoice shows an unexpected fee. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-0
+Invoice shows an unexpected fee. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-0
+Invoice shows an unexpected fee. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-0
+Invoice shows an unexpected fee. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-0
+Invoice shows an unexpected fee. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-0
+Invoice shows an unexpected fee. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-0
+Charged twice for one order. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-1
+"Charged twice for one order. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-1
+Charged twice for one order. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-1
+"Charged twice for one order. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-1
+Charged twice for one order. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-1
+"Charged twice for one order. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-1
+Charged twice for one order. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-1
+Charged twice for one order. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-1
+Charged twice for one order. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-1
+Charged twice for one order. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-1
+Charged twice for one order. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-1
+Charged twice for one order. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-1
+Charged twice for one order. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-1
+Charged twice for one order. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-1
+Charged twice for one order. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-1
+Charged twice for one order. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-1
+Charged twice for one order. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-1
+Charged twice for one order. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-1
+Refund has not reached my bank. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-2
+"Refund has not reached my bank. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-2
+Refund has not reached my bank. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-2
+"Refund has not reached my bank. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-2
+Refund has not reached my bank. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-2
+"Refund has not reached my bank. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-2
+Refund has not reached my bank. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-2
+Refund has not reached my bank. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-2
+Refund has not reached my bank. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-2
+Refund has not reached my bank. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-2
+Refund has not reached my bank. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-2
+Refund has not reached my bank. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-2
+Refund has not reached my bank. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-2
+Refund has not reached my bank. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-2
+Refund has not reached my bank. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-2
+Refund has not reached my bank. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-2
+Refund has not reached my bank. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-2
+Refund has not reached my bank. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-2
+Payment gateway rejected my card. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-3
+"Payment gateway rejected my card. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-3
+Payment gateway rejected my card. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-3
+"Payment gateway rejected my card. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-3
+Payment gateway rejected my card. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-3
+"Payment gateway rejected my card. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-3
+Payment gateway rejected my card. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-3
+Payment gateway rejected my card. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-3
+Payment gateway rejected my card. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-3
+Payment gateway rejected my card. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-3
+Payment gateway rejected my card. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-3
+Payment gateway rejected my card. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-3
+Payment gateway rejected my card. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-3
+Payment gateway rejected my card. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-3
+Payment gateway rejected my card. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-3
+Payment gateway rejected my card. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-3
+Payment gateway rejected my card. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-3
+Payment gateway rejected my card. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-3
+Download a tax receipt. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-4
+"Download a tax receipt. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-4
+Download a tax receipt. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-4
+"Download a tax receipt. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-4
+Download a tax receipt. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-4
+"Download a tax receipt. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-4
+Download a tax receipt. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-4
+Download a tax receipt. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-4
+Download a tax receipt. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-4
+Download a tax receipt. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-4
+Download a tax receipt. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-4
+Download a tax receipt. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-4
+Download a tax receipt. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-4
+Download a tax receipt. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-4
+Download a tax receipt. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-4
+Download a tax receipt. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-4
+Download a tax receipt. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-4
+Download a tax receipt. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-4
+Bank transfer is missing. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-5
+"Bank transfer is missing. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-5
+Bank transfer is missing. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-5
+"Bank transfer is missing. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-5
+Bank transfer is missing. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-5
+"Bank transfer is missing. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-5
+Bank transfer is missing. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-5
+Bank transfer is missing. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-5
+Bank transfer is missing. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-5
+Bank transfer is missing. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-5
+Bank transfer is missing. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-5
+Bank transfer is missing. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-5
+Bank transfer is missing. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-5
+Bank transfer is missing. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-5
+Bank transfer is missing. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-5
+Bank transfer is missing. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-5
+Bank transfer is missing. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-5
+Bank transfer is missing. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-5
+Voucher discount was not applied. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-6
+"Voucher discount was not applied. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-6
+Voucher discount was not applied. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-6
+"Voucher discount was not applied. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-6
+Voucher discount was not applied. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-6
+"Voucher discount was not applied. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-6
+Voucher discount was not applied. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-6
+Voucher discount was not applied. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-6
+Voucher discount was not applied. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-6
+Voucher discount was not applied. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-6
+Voucher discount was not applied. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-6
+Voucher discount was not applied. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-6
+Voucher discount was not applied. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-6
+Voucher discount was not applied. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-6
+Voucher discount was not applied. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-6
+Voucher discount was not applied. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-6
+Voucher discount was not applied. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-6
+Voucher discount was not applied. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-6
+Wrong currency on billing statement. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-7
+"Wrong currency on billing statement. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-7
+Wrong currency on billing statement. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-7
+"Wrong currency on billing statement. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-7
+Wrong currency on billing statement. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-7
+"Wrong currency on billing statement. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-7
+Wrong currency on billing statement. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-7
+Wrong currency on billing statement. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-7
+Wrong currency on billing statement. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-7
+Wrong currency on billing statement. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-7
+Wrong currency on billing statement. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-7
+Wrong currency on billing statement. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-7
+Wrong currency on billing statement. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-7
+Wrong currency on billing statement. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-7
+Wrong currency on billing statement. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-7
+Wrong currency on billing statement. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-7
+Wrong currency on billing statement. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-7
+Wrong currency on billing statement. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-7
+Payment pending after checkout. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-8
+"Payment pending after checkout. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-8
+Payment pending after checkout. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-8
+"Payment pending after checkout. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-8
+Payment pending after checkout. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-8
+"Payment pending after checkout. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-8
+Payment pending after checkout. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-8
+Payment pending after checkout. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-8
+Payment pending after checkout. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-8
+Payment pending after checkout. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-8
+Payment pending after checkout. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-8
+Payment pending after checkout. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-8
+Payment pending after checkout. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-8
+Payment pending after checkout. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-8
+Payment pending after checkout. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-8
+Payment pending after checkout. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-8
+Payment pending after checkout. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-8
+Payment pending after checkout. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-8
+Request a corrected invoice. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-9
+"Request a corrected invoice. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-9
+Request a corrected invoice. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-9
+"Request a corrected invoice. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-9
+Request a corrected invoice. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-9
+"Request a corrected invoice. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-9
+Request a corrected invoice. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-9
+Request a corrected invoice. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-9
+Request a corrected invoice. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-9
+Request a corrected invoice. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-9
+Request a corrected invoice. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-9
+Request a corrected invoice. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-9
+Request a corrected invoice. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-9
+Request a corrected invoice. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-9
+Request a corrected invoice. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-9
+Request a corrected invoice. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-9
+Request a corrected invoice. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-9
+Request a corrected invoice. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-9
+Refund credited to wrong account. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-10
+"Refund credited to wrong account. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-10
+Refund credited to wrong account. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-10
+"Refund credited to wrong account. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-10
+Refund credited to wrong account. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-10
+"Refund credited to wrong account. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-10
+Refund credited to wrong account. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-10
+Refund credited to wrong account. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-10
+Refund credited to wrong account. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-10
+Refund credited to wrong account. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-10
+Refund credited to wrong account. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-10
+Refund credited to wrong account. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-10
+Refund credited to wrong account. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-10
+Refund credited to wrong account. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-10
+Refund credited to wrong account. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-10
+Refund credited to wrong account. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-10
+Refund credited to wrong account. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-10
+Refund credited to wrong account. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-10
+Card authorization still on hold. There is no rush; I can wait. I appreciate your assistance.,billing,low,positive,billing-11
+"Card authorization still on hold. When convenient, please advise. Thank you for the excellent support so far.",billing,low,positive,billing-11
+Card authorization still on hold. There is no rush; I can wait. Please provide the next steps.,billing,low,neutral,billing-11
+"Card authorization still on hold. When convenient, please advise. I am requesting an update.",billing,low,neutral,billing-11
+Card authorization still on hold. There is no rush; I can wait. This experience has been disappointing.,billing,low,negative,billing-11
+"Card authorization still on hold. When convenient, please advise. I am very frustrated with this situation.",billing,low,negative,billing-11
+Card authorization still on hold. I need assistance by tomorrow. I appreciate your assistance.,billing,medium,positive,billing-11
+Card authorization still on hold. Please help me soon. Thank you for the excellent support so far.,billing,medium,positive,billing-11
+Card authorization still on hold. I need assistance by tomorrow. Please provide the next steps.,billing,medium,neutral,billing-11
+Card authorization still on hold. Please help me soon. I am requesting an update.,billing,medium,neutral,billing-11
+Card authorization still on hold. I need assistance by tomorrow. This experience has been disappointing.,billing,medium,negative,billing-11
+Card authorization still on hold. Please help me soon. I am very frustrated with this situation.,billing,medium,negative,billing-11
+Card authorization still on hold. Urgent: I cannot continue my work. I appreciate your assistance.,billing,high,positive,billing-11
+Card authorization still on hold. This must be investigated immediately. Thank you for the excellent support so far.,billing,high,positive,billing-11
+Card authorization still on hold. Urgent: I cannot continue my work. Please provide the next steps.,billing,high,neutral,billing-11
+Card authorization still on hold. This must be investigated immediately. I am requesting an update.,billing,high,neutral,billing-11
+Card authorization still on hold. Urgent: I cannot continue my work. This experience has been disappointing.,billing,high,negative,billing-11
+Card authorization still on hold. This must be investigated immediately. I am very frustrated with this situation.,billing,high,negative,billing-11
+Mobile application crashes on launch. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-0
+"Mobile application crashes on launch. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-0
+Mobile application crashes on launch. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-0
+"Mobile application crashes on launch. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-0
+Mobile application crashes on launch. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-0
+"Mobile application crashes on launch. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-0
+Mobile application crashes on launch. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-0
+Mobile application crashes on launch. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-0
+Mobile application crashes on launch. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-0
+Mobile application crashes on launch. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-0
+Mobile application crashes on launch. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-0
+Mobile application crashes on launch. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-0
+Mobile application crashes on launch. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-0
+Mobile application crashes on launch. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-0
+Mobile application crashes on launch. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-0
+Mobile application crashes on launch. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-0
+Mobile application crashes on launch. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-0
+Mobile application crashes on launch. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-0
+Website displays a blank screen. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-1
+"Website displays a blank screen. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-1
+Website displays a blank screen. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-1
+"Website displays a blank screen. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-1
+Website displays a blank screen. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-1
+"Website displays a blank screen. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-1
+Website displays a blank screen. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-1
+Website displays a blank screen. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-1
+Website displays a blank screen. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-1
+Website displays a blank screen. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-1
+Website displays a blank screen. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-1
+Website displays a blank screen. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-1
+Website displays a blank screen. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-1
+Website displays a blank screen. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-1
+Website displays a blank screen. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-1
+Website displays a blank screen. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-1
+Website displays a blank screen. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-1
+Website displays a blank screen. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-1
+API returns a timeout. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-2
+"API returns a timeout. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-2
+API returns a timeout. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-2
+"API returns a timeout. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-2
+API returns a timeout. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-2
+"API returns a timeout. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-2
+API returns a timeout. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-2
+API returns a timeout. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-2
+API returns a timeout. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-2
+API returns a timeout. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-2
+API returns a timeout. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-2
+API returns a timeout. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-2
+API returns a timeout. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-2
+API returns a timeout. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-2
+API returns a timeout. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-2
+API returns a timeout. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-2
+API returns a timeout. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-2
+API returns a timeout. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-2
+Export button does not respond. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-3
+"Export button does not respond. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-3
+Export button does not respond. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-3
+"Export button does not respond. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-3
+Export button does not respond. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-3
+"Export button does not respond. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-3
+Export button does not respond. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-3
+Export button does not respond. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-3
+Export button does not respond. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-3
+Export button does not respond. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-3
+Export button does not respond. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-3
+Export button does not respond. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-3
+Export button does not respond. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-3
+Export button does not respond. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-3
+Export button does not respond. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-3
+Export button does not respond. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-3
+Export button does not respond. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-3
+Export button does not respond. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-3
+Dashboard loads outdated information. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-4
+"Dashboard loads outdated information. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-4
+Dashboard loads outdated information. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-4
+"Dashboard loads outdated information. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-4
+Dashboard loads outdated information. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-4
+"Dashboard loads outdated information. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-4
+Dashboard loads outdated information. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-4
+Dashboard loads outdated information. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-4
+Dashboard loads outdated information. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-4
+Dashboard loads outdated information. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-4
+Dashboard loads outdated information. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-4
+Dashboard loads outdated information. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-4
+Dashboard loads outdated information. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-4
+Dashboard loads outdated information. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-4
+Dashboard loads outdated information. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-4
+Dashboard loads outdated information. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-4
+Dashboard loads outdated information. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-4
+Dashboard loads outdated information. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-4
+File upload fails unexpectedly. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-5
+"File upload fails unexpectedly. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-5
+File upload fails unexpectedly. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-5
+"File upload fails unexpectedly. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-5
+File upload fails unexpectedly. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-5
+"File upload fails unexpectedly. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-5
+File upload fails unexpectedly. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-5
+File upload fails unexpectedly. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-5
+File upload fails unexpectedly. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-5
+File upload fails unexpectedly. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-5
+File upload fails unexpectedly. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-5
+File upload fails unexpectedly. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-5
+File upload fails unexpectedly. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-5
+File upload fails unexpectedly. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-5
+File upload fails unexpectedly. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-5
+File upload fails unexpectedly. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-5
+File upload fails unexpectedly. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-5
+File upload fails unexpectedly. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-5
+Notifications are not arriving. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-6
+"Notifications are not arriving. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-6
+Notifications are not arriving. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-6
+"Notifications are not arriving. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-6
+Notifications are not arriving. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-6
+"Notifications are not arriving. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-6
+Notifications are not arriving. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-6
+Notifications are not arriving. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-6
+Notifications are not arriving. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-6
+Notifications are not arriving. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-6
+Notifications are not arriving. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-6
+Notifications are not arriving. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-6
+Notifications are not arriving. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-6
+Notifications are not arriving. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-6
+Notifications are not arriving. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-6
+Notifications are not arriving. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-6
+Notifications are not arriving. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-6
+Notifications are not arriving. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-6
+Application freezes during checkout. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-7
+"Application freezes during checkout. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-7
+Application freezes during checkout. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-7
+"Application freezes during checkout. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-7
+Application freezes during checkout. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-7
+"Application freezes during checkout. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-7
+Application freezes during checkout. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-7
+Application freezes during checkout. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-7
+Application freezes during checkout. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-7
+Application freezes during checkout. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-7
+Application freezes during checkout. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-7
+Application freezes during checkout. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-7
+Application freezes during checkout. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-7
+Application freezes during checkout. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-7
+Application freezes during checkout. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-7
+Application freezes during checkout. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-7
+Application freezes during checkout. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-7
+Application freezes during checkout. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-7
+Search results are empty. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-8
+"Search results are empty. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-8
+Search results are empty. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-8
+"Search results are empty. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-8
+Search results are empty. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-8
+"Search results are empty. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-8
+Search results are empty. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-8
+Search results are empty. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-8
+Search results are empty. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-8
+Search results are empty. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-8
+Search results are empty. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-8
+Search results are empty. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-8
+Search results are empty. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-8
+Search results are empty. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-8
+Search results are empty. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-8
+Search results are empty. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-8
+Search results are empty. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-8
+Search results are empty. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-8
+Unable to install the latest update. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-9
+"Unable to install the latest update. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-9
+Unable to install the latest update. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-9
+"Unable to install the latest update. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-9
+Unable to install the latest update. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-9
+"Unable to install the latest update. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-9
+Unable to install the latest update. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-9
+Unable to install the latest update. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-9
+Unable to install the latest update. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-9
+Unable to install the latest update. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-9
+Unable to install the latest update. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-9
+Unable to install the latest update. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-9
+Unable to install the latest update. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-9
+Unable to install the latest update. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-9
+Unable to install the latest update. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-9
+Unable to install the latest update. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-9
+Unable to install the latest update. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-9
+Unable to install the latest update. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-9
+Browser shows a network error. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-10
+"Browser shows a network error. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-10
+Browser shows a network error. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-10
+"Browser shows a network error. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-10
+Browser shows a network error. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-10
+"Browser shows a network error. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-10
+Browser shows a network error. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-10
+Browser shows a network error. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-10
+Browser shows a network error. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-10
+Browser shows a network error. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-10
+Browser shows a network error. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-10
+Browser shows a network error. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-10
+Browser shows a network error. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-10
+Browser shows a network error. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-10
+Browser shows a network error. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-10
+Browser shows a network error. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-10
+Browser shows a network error. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-10
+Browser shows a network error. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-10
+Reports display incorrect dates. There is no rush; I can wait. I appreciate your assistance.,technical,low,positive,technical-11
+"Reports display incorrect dates. When convenient, please advise. Thank you for the excellent support so far.",technical,low,positive,technical-11
+Reports display incorrect dates. There is no rush; I can wait. Please provide the next steps.,technical,low,neutral,technical-11
+"Reports display incorrect dates. When convenient, please advise. I am requesting an update.",technical,low,neutral,technical-11
+Reports display incorrect dates. There is no rush; I can wait. This experience has been disappointing.,technical,low,negative,technical-11
+"Reports display incorrect dates. When convenient, please advise. I am very frustrated with this situation.",technical,low,negative,technical-11
+Reports display incorrect dates. I need assistance by tomorrow. I appreciate your assistance.,technical,medium,positive,technical-11
+Reports display incorrect dates. Please help me soon. Thank you for the excellent support so far.,technical,medium,positive,technical-11
+Reports display incorrect dates. I need assistance by tomorrow. Please provide the next steps.,technical,medium,neutral,technical-11
+Reports display incorrect dates. Please help me soon. I am requesting an update.,technical,medium,neutral,technical-11
+Reports display incorrect dates. I need assistance by tomorrow. This experience has been disappointing.,technical,medium,negative,technical-11
+Reports display incorrect dates. Please help me soon. I am very frustrated with this situation.,technical,medium,negative,technical-11
+Reports display incorrect dates. Urgent: I cannot continue my work. I appreciate your assistance.,technical,high,positive,technical-11
+Reports display incorrect dates. This must be investigated immediately. Thank you for the excellent support so far.,technical,high,positive,technical-11
+Reports display incorrect dates. Urgent: I cannot continue my work. Please provide the next steps.,technical,high,neutral,technical-11
+Reports display incorrect dates. This must be investigated immediately. I am requesting an update.,technical,high,neutral,technical-11
+Reports display incorrect dates. Urgent: I cannot continue my work. This experience has been disappointing.,technical,high,negative,technical-11
+Reports display incorrect dates. This must be investigated immediately. I am very frustrated with this situation.,technical,high,negative,technical-11
+Forgot my login password. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-0
+"Forgot my login password. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-0
+Forgot my login password. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-0
+"Forgot my login password. When convenient, please advise. I am requesting an update.",account,low,neutral,account-0
+Forgot my login password. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-0
+"Forgot my login password. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-0
+Forgot my login password. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-0
+Forgot my login password. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-0
+Forgot my login password. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-0
+Forgot my login password. Please help me soon. I am requesting an update.,account,medium,neutral,account-0
+Forgot my login password. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-0
+Forgot my login password. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-0
+Forgot my login password. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-0
+Forgot my login password. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-0
+Forgot my login password. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-0
+Forgot my login password. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-0
+Forgot my login password. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-0
+Forgot my login password. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-0
+Need to update registered email. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-1
+"Need to update registered email. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-1
+Need to update registered email. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-1
+"Need to update registered email. When convenient, please advise. I am requesting an update.",account,low,neutral,account-1
+Need to update registered email. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-1
+"Need to update registered email. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-1
+Need to update registered email. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-1
+Need to update registered email. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-1
+Need to update registered email. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-1
+Need to update registered email. Please help me soon. I am requesting an update.,account,medium,neutral,account-1
+Need to update registered email. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-1
+Need to update registered email. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-1
+Need to update registered email. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-1
+Need to update registered email. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-1
+Need to update registered email. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-1
+Need to update registered email. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-1
+Need to update registered email. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-1
+Need to update registered email. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-1
+Verification message never arrived. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-2
+"Verification message never arrived. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-2
+Verification message never arrived. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-2
+"Verification message never arrived. When convenient, please advise. I am requesting an update.",account,low,neutral,account-2
+Verification message never arrived. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-2
+"Verification message never arrived. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-2
+Verification message never arrived. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-2
+Verification message never arrived. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-2
+Verification message never arrived. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-2
+Verification message never arrived. Please help me soon. I am requesting an update.,account,medium,neutral,account-2
+Verification message never arrived. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-2
+Verification message never arrived. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-2
+Verification message never arrived. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-2
+Verification message never arrived. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-2
+Verification message never arrived. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-2
+Verification message never arrived. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-2
+Verification message never arrived. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-2
+Verification message never arrived. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-2
+Cannot change my profile photo. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-3
+"Cannot change my profile photo. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-3
+Cannot change my profile photo. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-3
+"Cannot change my profile photo. When convenient, please advise. I am requesting an update.",account,low,neutral,account-3
+Cannot change my profile photo. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-3
+"Cannot change my profile photo. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-3
+Cannot change my profile photo. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-3
+Cannot change my profile photo. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-3
+Cannot change my profile photo. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-3
+Cannot change my profile photo. Please help me soon. I am requesting an update.,account,medium,neutral,account-3
+Cannot change my profile photo. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-3
+Cannot change my profile photo. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-3
+Cannot change my profile photo. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-3
+Cannot change my profile photo. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-3
+Cannot change my profile photo. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-3
+Cannot change my profile photo. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-3
+Cannot change my profile photo. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-3
+Cannot change my profile photo. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-3
+Account locked after several attempts. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-4
+"Account locked after several attempts. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-4
+Account locked after several attempts. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-4
+"Account locked after several attempts. When convenient, please advise. I am requesting an update.",account,low,neutral,account-4
+Account locked after several attempts. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-4
+"Account locked after several attempts. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-4
+Account locked after several attempts. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-4
+Account locked after several attempts. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-4
+Account locked after several attempts. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-4
+Account locked after several attempts. Please help me soon. I am requesting an update.,account,medium,neutral,account-4
+Account locked after several attempts. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-4
+Account locked after several attempts. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-4
+Account locked after several attempts. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-4
+Account locked after several attempts. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-4
+Account locked after several attempts. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-4
+Account locked after several attempts. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-4
+Account locked after several attempts. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-4
+Account locked after several attempts. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-4
+Merge two duplicate accounts. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-5
+"Merge two duplicate accounts. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-5
+Merge two duplicate accounts. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-5
+"Merge two duplicate accounts. When convenient, please advise. I am requesting an update.",account,low,neutral,account-5
+Merge two duplicate accounts. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-5
+"Merge two duplicate accounts. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-5
+Merge two duplicate accounts. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-5
+Merge two duplicate accounts. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-5
+Merge two duplicate accounts. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-5
+Merge two duplicate accounts. Please help me soon. I am requesting an update.,account,medium,neutral,account-5
+Merge two duplicate accounts. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-5
+Merge two duplicate accounts. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-5
+Merge two duplicate accounts. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-5
+Merge two duplicate accounts. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-5
+Merge two duplicate accounts. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-5
+Merge two duplicate accounts. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-5
+Merge two duplicate accounts. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-5
+Merge two duplicate accounts. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-5
+Request account deletion. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-6
+"Request account deletion. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-6
+Request account deletion. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-6
+"Request account deletion. When convenient, please advise. I am requesting an update.",account,low,neutral,account-6
+Request account deletion. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-6
+"Request account deletion. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-6
+Request account deletion. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-6
+Request account deletion. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-6
+Request account deletion. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-6
+Request account deletion. Please help me soon. I am requesting an update.,account,medium,neutral,account-6
+Request account deletion. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-6
+Request account deletion. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-6
+Request account deletion. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-6
+Request account deletion. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-6
+Request account deletion. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-6
+Request account deletion. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-6
+Request account deletion. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-6
+Request account deletion. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-6
+Change mobile phone number. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-7
+"Change mobile phone number. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-7
+Change mobile phone number. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-7
+"Change mobile phone number. When convenient, please advise. I am requesting an update.",account,low,neutral,account-7
+Change mobile phone number. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-7
+"Change mobile phone number. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-7
+Change mobile phone number. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-7
+Change mobile phone number. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-7
+Change mobile phone number. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-7
+Change mobile phone number. Please help me soon. I am requesting an update.,account,medium,neutral,account-7
+Change mobile phone number. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-7
+Change mobile phone number. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-7
+Change mobile phone number. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-7
+Change mobile phone number. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-7
+Change mobile phone number. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-7
+Change mobile phone number. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-7
+Change mobile phone number. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-7
+Change mobile phone number. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-7
+Username is not recognized. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-8
+"Username is not recognized. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-8
+Username is not recognized. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-8
+"Username is not recognized. When convenient, please advise. I am requesting an update.",account,low,neutral,account-8
+Username is not recognized. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-8
+"Username is not recognized. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-8
+Username is not recognized. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-8
+Username is not recognized. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-8
+Username is not recognized. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-8
+Username is not recognized. Please help me soon. I am requesting an update.,account,medium,neutral,account-8
+Username is not recognized. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-8
+Username is not recognized. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-8
+Username is not recognized. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-8
+Username is not recognized. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-8
+Username is not recognized. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-8
+Username is not recognized. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-8
+Username is not recognized. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-8
+Username is not recognized. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-8
+Unable to reset password. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-9
+"Unable to reset password. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-9
+Unable to reset password. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-9
+"Unable to reset password. When convenient, please advise. I am requesting an update.",account,low,neutral,account-9
+Unable to reset password. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-9
+"Unable to reset password. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-9
+Unable to reset password. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-9
+Unable to reset password. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-9
+Unable to reset password. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-9
+Unable to reset password. Please help me soon. I am requesting an update.,account,medium,neutral,account-9
+Unable to reset password. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-9
+Unable to reset password. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-9
+Unable to reset password. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-9
+Unable to reset password. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-9
+Unable to reset password. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-9
+Unable to reset password. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-9
+Unable to reset password. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-9
+Unable to reset password. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-9
+Profile settings do not save. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-10
+"Profile settings do not save. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-10
+Profile settings do not save. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-10
+"Profile settings do not save. When convenient, please advise. I am requesting an update.",account,low,neutral,account-10
+Profile settings do not save. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-10
+"Profile settings do not save. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-10
+Profile settings do not save. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-10
+Profile settings do not save. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-10
+Profile settings do not save. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-10
+Profile settings do not save. Please help me soon. I am requesting an update.,account,medium,neutral,account-10
+Profile settings do not save. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-10
+Profile settings do not save. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-10
+Profile settings do not save. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-10
+Profile settings do not save. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-10
+Profile settings do not save. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-10
+Profile settings do not save. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-10
+Profile settings do not save. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-10
+Profile settings do not save. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-10
+Email confirmation link expired. There is no rush; I can wait. I appreciate your assistance.,account,low,positive,account-11
+"Email confirmation link expired. When convenient, please advise. Thank you for the excellent support so far.",account,low,positive,account-11
+Email confirmation link expired. There is no rush; I can wait. Please provide the next steps.,account,low,neutral,account-11
+"Email confirmation link expired. When convenient, please advise. I am requesting an update.",account,low,neutral,account-11
+Email confirmation link expired. There is no rush; I can wait. This experience has been disappointing.,account,low,negative,account-11
+"Email confirmation link expired. When convenient, please advise. I am very frustrated with this situation.",account,low,negative,account-11
+Email confirmation link expired. I need assistance by tomorrow. I appreciate your assistance.,account,medium,positive,account-11
+Email confirmation link expired. Please help me soon. Thank you for the excellent support so far.,account,medium,positive,account-11
+Email confirmation link expired. I need assistance by tomorrow. Please provide the next steps.,account,medium,neutral,account-11
+Email confirmation link expired. Please help me soon. I am requesting an update.,account,medium,neutral,account-11
+Email confirmation link expired. I need assistance by tomorrow. This experience has been disappointing.,account,medium,negative,account-11
+Email confirmation link expired. Please help me soon. I am very frustrated with this situation.,account,medium,negative,account-11
+Email confirmation link expired. Urgent: I cannot continue my work. I appreciate your assistance.,account,high,positive,account-11
+Email confirmation link expired. This must be investigated immediately. Thank you for the excellent support so far.,account,high,positive,account-11
+Email confirmation link expired. Urgent: I cannot continue my work. Please provide the next steps.,account,high,neutral,account-11
+Email confirmation link expired. This must be investigated immediately. I am requesting an update.,account,high,neutral,account-11
+Email confirmation link expired. Urgent: I cannot continue my work. This experience has been disappointing.,account,high,negative,account-11
+Email confirmation link expired. This must be investigated immediately. I am very frustrated with this situation.,account,high,negative,account-11
+Parcel has not arrived. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-0
+"Parcel has not arrived. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-0
+Parcel has not arrived. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-0
+"Parcel has not arrived. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-0
+Parcel has not arrived. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-0
+"Parcel has not arrived. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-0
+Parcel has not arrived. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-0
+Parcel has not arrived. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-0
+Parcel has not arrived. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-0
+Parcel has not arrived. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-0
+Parcel has not arrived. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-0
+Parcel has not arrived. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-0
+Parcel has not arrived. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-0
+Parcel has not arrived. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-0
+Parcel has not arrived. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-0
+Parcel has not arrived. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-0
+Parcel has not arrived. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-0
+Parcel has not arrived. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-0
+Tracking number is invalid. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-1
+"Tracking number is invalid. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-1
+Tracking number is invalid. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-1
+"Tracking number is invalid. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-1
+Tracking number is invalid. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-1
+"Tracking number is invalid. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-1
+Tracking number is invalid. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-1
+Tracking number is invalid. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-1
+Tracking number is invalid. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-1
+Tracking number is invalid. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-1
+Tracking number is invalid. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-1
+Tracking number is invalid. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-1
+Tracking number is invalid. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-1
+Tracking number is invalid. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-1
+Tracking number is invalid. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-1
+Tracking number is invalid. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-1
+Tracking number is invalid. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-1
+Tracking number is invalid. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-1
+Order delivered to incorrect address. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-2
+"Order delivered to incorrect address. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-2
+Order delivered to incorrect address. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-2
+"Order delivered to incorrect address. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-2
+Order delivered to incorrect address. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-2
+"Order delivered to incorrect address. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-2
+Order delivered to incorrect address. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-2
+Order delivered to incorrect address. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-2
+Order delivered to incorrect address. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-2
+Order delivered to incorrect address. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-2
+Order delivered to incorrect address. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-2
+Order delivered to incorrect address. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-2
+Order delivered to incorrect address. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-2
+Order delivered to incorrect address. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-2
+Order delivered to incorrect address. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-2
+Order delivered to incorrect address. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-2
+Order delivered to incorrect address. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-2
+Order delivered to incorrect address. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-2
+Package arrived damaged. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-3
+"Package arrived damaged. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-3
+Package arrived damaged. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-3
+"Package arrived damaged. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-3
+Package arrived damaged. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-3
+"Package arrived damaged. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-3
+Package arrived damaged. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-3
+Package arrived damaged. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-3
+Package arrived damaged. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-3
+Package arrived damaged. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-3
+Package arrived damaged. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-3
+Package arrived damaged. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-3
+Package arrived damaged. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-3
+Package arrived damaged. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-3
+Package arrived damaged. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-3
+Package arrived damaged. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-3
+Package arrived damaged. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-3
+Package arrived damaged. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-3
+Missing item from shipment. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-4
+"Missing item from shipment. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-4
+Missing item from shipment. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-4
+"Missing item from shipment. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-4
+Missing item from shipment. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-4
+"Missing item from shipment. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-4
+Missing item from shipment. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-4
+Missing item from shipment. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-4
+Missing item from shipment. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-4
+Missing item from shipment. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-4
+Missing item from shipment. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-4
+Missing item from shipment. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-4
+Missing item from shipment. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-4
+Missing item from shipment. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-4
+Missing item from shipment. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-4
+Missing item from shipment. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-4
+Missing item from shipment. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-4
+Missing item from shipment. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-4
+Request a different delivery date. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-5
+"Request a different delivery date. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-5
+Request a different delivery date. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-5
+"Request a different delivery date. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-5
+Request a different delivery date. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-5
+"Request a different delivery date. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-5
+Request a different delivery date. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-5
+Request a different delivery date. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-5
+Request a different delivery date. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-5
+Request a different delivery date. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-5
+Request a different delivery date. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-5
+Request a different delivery date. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-5
+Request a different delivery date. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-5
+Request a different delivery date. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-5
+Request a different delivery date. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-5
+Request a different delivery date. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-5
+Request a different delivery date. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-5
+Request a different delivery date. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-5
+Delivery partner could not locate me. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-6
+"Delivery partner could not locate me. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-6
+Delivery partner could not locate me. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-6
+"Delivery partner could not locate me. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-6
+Delivery partner could not locate me. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-6
+"Delivery partner could not locate me. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-6
+Delivery partner could not locate me. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-6
+Delivery partner could not locate me. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-6
+Delivery partner could not locate me. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-6
+Delivery partner could not locate me. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-6
+Delivery partner could not locate me. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-6
+Delivery partner could not locate me. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-6
+Delivery partner could not locate me. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-6
+Delivery partner could not locate me. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-6
+Delivery partner could not locate me. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-6
+Delivery partner could not locate me. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-6
+Delivery partner could not locate me. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-6
+Delivery partner could not locate me. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-6
+Shipment is marked delivered but missing. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-7
+"Shipment is marked delivered but missing. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-7
+Shipment is marked delivered but missing. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-7
+"Shipment is marked delivered but missing. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-7
+Shipment is marked delivered but missing. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-7
+"Shipment is marked delivered but missing. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-7
+Shipment is marked delivered but missing. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-7
+Shipment is marked delivered but missing. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-7
+Shipment is marked delivered but missing. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-7
+Shipment is marked delivered but missing. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-7
+Shipment is marked delivered but missing. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-7
+Shipment is marked delivered but missing. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-7
+Shipment is marked delivered but missing. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-7
+Shipment is marked delivered but missing. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-7
+Shipment is marked delivered but missing. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-7
+Shipment is marked delivered but missing. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-7
+Shipment is marked delivered but missing. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-7
+Shipment is marked delivered but missing. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-7
+International order held at customs. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-8
+"International order held at customs. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-8
+International order held at customs. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-8
+"International order held at customs. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-8
+International order held at customs. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-8
+"International order held at customs. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-8
+International order held at customs. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-8
+International order held at customs. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-8
+International order held at customs. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-8
+International order held at customs. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-8
+International order held at customs. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-8
+International order held at customs. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-8
+International order held at customs. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-8
+International order held at customs. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-8
+International order held at customs. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-8
+International order held at customs. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-8
+International order held at customs. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-8
+International order held at customs. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-8
+Need to change the shipping address. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-9
+"Need to change the shipping address. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-9
+Need to change the shipping address. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-9
+"Need to change the shipping address. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-9
+Need to change the shipping address. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-9
+"Need to change the shipping address. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-9
+Need to change the shipping address. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-9
+Need to change the shipping address. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-9
+Need to change the shipping address. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-9
+Need to change the shipping address. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-9
+Need to change the shipping address. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-9
+Need to change the shipping address. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-9
+Need to change the shipping address. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-9
+Need to change the shipping address. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-9
+Need to change the shipping address. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-9
+Need to change the shipping address. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-9
+Need to change the shipping address. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-9
+Need to change the shipping address. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-9
+Courier pickup was cancelled. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-10
+"Courier pickup was cancelled. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-10
+Courier pickup was cancelled. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-10
+"Courier pickup was cancelled. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-10
+Courier pickup was cancelled. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-10
+"Courier pickup was cancelled. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-10
+Courier pickup was cancelled. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-10
+Courier pickup was cancelled. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-10
+Courier pickup was cancelled. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-10
+Courier pickup was cancelled. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-10
+Courier pickup was cancelled. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-10
+Courier pickup was cancelled. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-10
+Courier pickup was cancelled. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-10
+Courier pickup was cancelled. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-10
+Courier pickup was cancelled. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-10
+Courier pickup was cancelled. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-10
+Courier pickup was cancelled. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-10
+Courier pickup was cancelled. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-10
+Order stuck in transit. There is no rush; I can wait. I appreciate your assistance.,delivery,low,positive,delivery-11
+"Order stuck in transit. When convenient, please advise. Thank you for the excellent support so far.",delivery,low,positive,delivery-11
+Order stuck in transit. There is no rush; I can wait. Please provide the next steps.,delivery,low,neutral,delivery-11
+"Order stuck in transit. When convenient, please advise. I am requesting an update.",delivery,low,neutral,delivery-11
+Order stuck in transit. There is no rush; I can wait. This experience has been disappointing.,delivery,low,negative,delivery-11
+"Order stuck in transit. When convenient, please advise. I am very frustrated with this situation.",delivery,low,negative,delivery-11
+Order stuck in transit. I need assistance by tomorrow. I appreciate your assistance.,delivery,medium,positive,delivery-11
+Order stuck in transit. Please help me soon. Thank you for the excellent support so far.,delivery,medium,positive,delivery-11
+Order stuck in transit. I need assistance by tomorrow. Please provide the next steps.,delivery,medium,neutral,delivery-11
+Order stuck in transit. Please help me soon. I am requesting an update.,delivery,medium,neutral,delivery-11
+Order stuck in transit. I need assistance by tomorrow. This experience has been disappointing.,delivery,medium,negative,delivery-11
+Order stuck in transit. Please help me soon. I am very frustrated with this situation.,delivery,medium,negative,delivery-11
+Order stuck in transit. Urgent: I cannot continue my work. I appreciate your assistance.,delivery,high,positive,delivery-11
+Order stuck in transit. This must be investigated immediately. Thank you for the excellent support so far.,delivery,high,positive,delivery-11
+Order stuck in transit. Urgent: I cannot continue my work. Please provide the next steps.,delivery,high,neutral,delivery-11
+Order stuck in transit. This must be investigated immediately. I am requesting an update.,delivery,high,neutral,delivery-11
+Order stuck in transit. Urgent: I cannot continue my work. This experience has been disappointing.,delivery,high,negative,delivery-11
+Order stuck in transit. This must be investigated immediately. I am very frustrated with this situation.,delivery,high,negative,delivery-11
+Cancel my monthly subscription. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-0
+"Cancel my monthly subscription. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-0
+Cancel my monthly subscription. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-0
+"Cancel my monthly subscription. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-0
+Cancel my monthly subscription. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-0
+"Cancel my monthly subscription. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-0
+Cancel my monthly subscription. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-0
+Cancel my monthly subscription. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-0
+Cancel my monthly subscription. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-0
+Cancel my monthly subscription. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-0
+Cancel my monthly subscription. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-0
+Cancel my monthly subscription. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-0
+Cancel my monthly subscription. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-0
+Cancel my monthly subscription. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-0
+Cancel my monthly subscription. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-0
+Cancel my monthly subscription. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-0
+Cancel my monthly subscription. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-0
+Cancel my monthly subscription. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-0
+Upgrade to annual plan. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-1
+"Upgrade to annual plan. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-1
+Upgrade to annual plan. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-1
+"Upgrade to annual plan. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-1
+Upgrade to annual plan. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-1
+"Upgrade to annual plan. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-1
+Upgrade to annual plan. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-1
+Upgrade to annual plan. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-1
+Upgrade to annual plan. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-1
+Upgrade to annual plan. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-1
+Upgrade to annual plan. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-1
+Upgrade to annual plan. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-1
+Upgrade to annual plan. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-1
+Upgrade to annual plan. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-1
+Upgrade to annual plan. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-1
+Upgrade to annual plan. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-1
+Upgrade to annual plan. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-1
+Upgrade to annual plan. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-1
+Trial period has expired. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-2
+"Trial period has expired. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-2
+Trial period has expired. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-2
+"Trial period has expired. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-2
+Trial period has expired. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-2
+"Trial period has expired. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-2
+Trial period has expired. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-2
+Trial period has expired. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-2
+Trial period has expired. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-2
+Trial period has expired. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-2
+Trial period has expired. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-2
+Trial period has expired. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-2
+Trial period has expired. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-2
+Trial period has expired. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-2
+Trial period has expired. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-2
+Trial period has expired. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-2
+Trial period has expired. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-2
+Trial period has expired. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-2
+Downgrade premium membership. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-3
+"Downgrade premium membership. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-3
+Downgrade premium membership. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-3
+"Downgrade premium membership. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-3
+Downgrade premium membership. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-3
+"Downgrade premium membership. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-3
+Downgrade premium membership. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-3
+Downgrade premium membership. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-3
+Downgrade premium membership. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-3
+Downgrade premium membership. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-3
+Downgrade premium membership. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-3
+Downgrade premium membership. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-3
+Downgrade premium membership. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-3
+Downgrade premium membership. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-3
+Downgrade premium membership. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-3
+Downgrade premium membership. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-3
+Downgrade premium membership. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-3
+Downgrade premium membership. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-3
+Renewal date is incorrect. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-4
+"Renewal date is incorrect. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-4
+Renewal date is incorrect. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-4
+"Renewal date is incorrect. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-4
+Renewal date is incorrect. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-4
+"Renewal date is incorrect. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-4
+Renewal date is incorrect. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-4
+Renewal date is incorrect. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-4
+Renewal date is incorrect. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-4
+Renewal date is incorrect. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-4
+Renewal date is incorrect. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-4
+Renewal date is incorrect. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-4
+Renewal date is incorrect. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-4
+Renewal date is incorrect. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-4
+Renewal date is incorrect. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-4
+Renewal date is incorrect. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-4
+Renewal date is incorrect. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-4
+Renewal date is incorrect. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-4
+Cannot access premium benefits. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-5
+"Cannot access premium benefits. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-5
+Cannot access premium benefits. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-5
+"Cannot access premium benefits. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-5
+Cannot access premium benefits. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-5
+"Cannot access premium benefits. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-5
+Cannot access premium benefits. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-5
+Cannot access premium benefits. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-5
+Cannot access premium benefits. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-5
+Cannot access premium benefits. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-5
+Cannot access premium benefits. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-5
+Cannot access premium benefits. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-5
+Cannot access premium benefits. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-5
+Cannot access premium benefits. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-5
+Cannot access premium benefits. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-5
+Cannot access premium benefits. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-5
+Cannot access premium benefits. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-5
+Cannot access premium benefits. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-5
+Pause my membership temporarily. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-6
+"Pause my membership temporarily. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-6
+Pause my membership temporarily. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-6
+"Pause my membership temporarily. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-6
+Pause my membership temporarily. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-6
+"Pause my membership temporarily. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-6
+Pause my membership temporarily. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-6
+Pause my membership temporarily. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-6
+Pause my membership temporarily. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-6
+Pause my membership temporarily. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-6
+Pause my membership temporarily. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-6
+Pause my membership temporarily. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-6
+Pause my membership temporarily. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-6
+Pause my membership temporarily. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-6
+Pause my membership temporarily. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-6
+Pause my membership temporarily. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-6
+Pause my membership temporarily. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-6
+Pause my membership temporarily. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-6
+Plan renewed without reminder. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-7
+"Plan renewed without reminder. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-7
+Plan renewed without reminder. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-7
+"Plan renewed without reminder. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-7
+Plan renewed without reminder. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-7
+"Plan renewed without reminder. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-7
+Plan renewed without reminder. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-7
+Plan renewed without reminder. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-7
+Plan renewed without reminder. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-7
+Plan renewed without reminder. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-7
+Plan renewed without reminder. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-7
+Plan renewed without reminder. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-7
+Plan renewed without reminder. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-7
+Plan renewed without reminder. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-7
+Plan renewed without reminder. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-7
+Plan renewed without reminder. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-7
+Plan renewed without reminder. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-7
+Plan renewed without reminder. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-7
+Subscription discount disappeared. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-8
+"Subscription discount disappeared. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-8
+Subscription discount disappeared. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-8
+"Subscription discount disappeared. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-8
+Subscription discount disappeared. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-8
+"Subscription discount disappeared. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-8
+Subscription discount disappeared. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-8
+Subscription discount disappeared. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-8
+Subscription discount disappeared. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-8
+Subscription discount disappeared. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-8
+Subscription discount disappeared. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-8
+Subscription discount disappeared. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-8
+Subscription discount disappeared. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-8
+Subscription discount disappeared. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-8
+Subscription discount disappeared. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-8
+Subscription discount disappeared. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-8
+Subscription discount disappeared. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-8
+Subscription discount disappeared. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-8
+Switch seats in team plan. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-9
+"Switch seats in team plan. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-9
+Switch seats in team plan. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-9
+"Switch seats in team plan. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-9
+Switch seats in team plan. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-9
+"Switch seats in team plan. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-9
+Switch seats in team plan. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-9
+Switch seats in team plan. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-9
+Switch seats in team plan. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-9
+Switch seats in team plan. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-9
+Switch seats in team plan. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-9
+Switch seats in team plan. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-9
+Switch seats in team plan. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-9
+Switch seats in team plan. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-9
+Switch seats in team plan. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-9
+Switch seats in team plan. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-9
+Switch seats in team plan. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-9
+Switch seats in team plan. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-9
+Unable to activate trial. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-10
+"Unable to activate trial. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-10
+Unable to activate trial. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-10
+"Unable to activate trial. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-10
+Unable to activate trial. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-10
+"Unable to activate trial. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-10
+Unable to activate trial. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-10
+Unable to activate trial. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-10
+Unable to activate trial. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-10
+Unable to activate trial. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-10
+Unable to activate trial. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-10
+Unable to activate trial. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-10
+Unable to activate trial. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-10
+Unable to activate trial. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-10
+Unable to activate trial. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-10
+Unable to activate trial. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-10
+Unable to activate trial. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-10
+Unable to activate trial. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-10
+Need renewal confirmation. There is no rush; I can wait. I appreciate your assistance.,subscription,low,positive,subscription-11
+"Need renewal confirmation. When convenient, please advise. Thank you for the excellent support so far.",subscription,low,positive,subscription-11
+Need renewal confirmation. There is no rush; I can wait. Please provide the next steps.,subscription,low,neutral,subscription-11
+"Need renewal confirmation. When convenient, please advise. I am requesting an update.",subscription,low,neutral,subscription-11
+Need renewal confirmation. There is no rush; I can wait. This experience has been disappointing.,subscription,low,negative,subscription-11
+"Need renewal confirmation. When convenient, please advise. I am very frustrated with this situation.",subscription,low,negative,subscription-11
+Need renewal confirmation. I need assistance by tomorrow. I appreciate your assistance.,subscription,medium,positive,subscription-11
+Need renewal confirmation. Please help me soon. Thank you for the excellent support so far.,subscription,medium,positive,subscription-11
+Need renewal confirmation. I need assistance by tomorrow. Please provide the next steps.,subscription,medium,neutral,subscription-11
+Need renewal confirmation. Please help me soon. I am requesting an update.,subscription,medium,neutral,subscription-11
+Need renewal confirmation. I need assistance by tomorrow. This experience has been disappointing.,subscription,medium,negative,subscription-11
+Need renewal confirmation. Please help me soon. I am very frustrated with this situation.,subscription,medium,negative,subscription-11
+Need renewal confirmation. Urgent: I cannot continue my work. I appreciate your assistance.,subscription,high,positive,subscription-11
+Need renewal confirmation. This must be investigated immediately. Thank you for the excellent support so far.,subscription,high,positive,subscription-11
+Need renewal confirmation. Urgent: I cannot continue my work. Please provide the next steps.,subscription,high,neutral,subscription-11
+Need renewal confirmation. This must be investigated immediately. I am requesting an update.,subscription,high,neutral,subscription-11
+Need renewal confirmation. Urgent: I cannot continue my work. This experience has been disappointing.,subscription,high,negative,subscription-11
+Need renewal confirmation. This must be investigated immediately. I am very frustrated with this situation.,subscription,high,negative,subscription-11
+Unknown device signed into my account. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-0
+"Unknown device signed into my account. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-0
+Unknown device signed into my account. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-0
+"Unknown device signed into my account. When convenient, please advise. I am requesting an update.",security,low,neutral,security-0
+Unknown device signed into my account. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-0
+"Unknown device signed into my account. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-0
+Unknown device signed into my account. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-0
+Unknown device signed into my account. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-0
+Unknown device signed into my account. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-0
+Unknown device signed into my account. Please help me soon. I am requesting an update.,security,medium,neutral,security-0
+Unknown device signed into my account. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-0
+Unknown device signed into my account. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-0
+Unknown device signed into my account. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-0
+Unknown device signed into my account. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-0
+Unknown device signed into my account. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-0
+Unknown device signed into my account. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-0
+Unknown device signed into my account. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-0
+Unknown device signed into my account. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-0
+Received suspicious verification messages. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-1
+"Received suspicious verification messages. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-1
+Received suspicious verification messages. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-1
+"Received suspicious verification messages. When convenient, please advise. I am requesting an update.",security,low,neutral,security-1
+Received suspicious verification messages. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-1
+"Received suspicious verification messages. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-1
+Received suspicious verification messages. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-1
+Received suspicious verification messages. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-1
+Received suspicious verification messages. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-1
+Received suspicious verification messages. Please help me soon. I am requesting an update.,security,medium,neutral,security-1
+Received suspicious verification messages. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-1
+Received suspicious verification messages. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-1
+Received suspicious verification messages. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-1
+Received suspicious verification messages. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-1
+Received suspicious verification messages. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-1
+Received suspicious verification messages. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-1
+Received suspicious verification messages. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-1
+Received suspicious verification messages. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-1
+Unexpected password reset notification. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-2
+"Unexpected password reset notification. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-2
+Unexpected password reset notification. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-2
+"Unexpected password reset notification. When convenient, please advise. I am requesting an update.",security,low,neutral,security-2
+Unexpected password reset notification. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-2
+"Unexpected password reset notification. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-2
+Unexpected password reset notification. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-2
+Unexpected password reset notification. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-2
+Unexpected password reset notification. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-2
+Unexpected password reset notification. Please help me soon. I am requesting an update.,security,medium,neutral,security-2
+Unexpected password reset notification. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-2
+Unexpected password reset notification. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-2
+Unexpected password reset notification. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-2
+Unexpected password reset notification. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-2
+Unexpected password reset notification. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-2
+Unexpected password reset notification. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-2
+Unexpected password reset notification. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-2
+Unexpected password reset notification. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-2
+Possible account takeover. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-3
+"Possible account takeover. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-3
+Possible account takeover. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-3
+"Possible account takeover. When convenient, please advise. I am requesting an update.",security,low,neutral,security-3
+Possible account takeover. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-3
+"Possible account takeover. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-3
+Possible account takeover. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-3
+Possible account takeover. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-3
+Possible account takeover. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-3
+Possible account takeover. Please help me soon. I am requesting an update.,security,medium,neutral,security-3
+Possible account takeover. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-3
+Possible account takeover. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-3
+Possible account takeover. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-3
+Possible account takeover. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-3
+Possible account takeover. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-3
+Possible account takeover. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-3
+Possible account takeover. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-3
+Possible account takeover. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-3
+Report a phishing email. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-4
+"Report a phishing email. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-4
+Report a phishing email. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-4
+"Report a phishing email. When convenient, please advise. I am requesting an update.",security,low,neutral,security-4
+Report a phishing email. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-4
+"Report a phishing email. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-4
+Report a phishing email. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-4
+Report a phishing email. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-4
+Report a phishing email. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-4
+Report a phishing email. Please help me soon. I am requesting an update.,security,medium,neutral,security-4
+Report a phishing email. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-4
+Report a phishing email. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-4
+Report a phishing email. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-4
+Report a phishing email. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-4
+Report a phishing email. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-4
+Report a phishing email. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-4
+Report a phishing email. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-4
+Report a phishing email. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-4
+Unauthorized transaction on my account. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-5
+"Unauthorized transaction on my account. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-5
+Unauthorized transaction on my account. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-5
+"Unauthorized transaction on my account. When convenient, please advise. I am requesting an update.",security,low,neutral,security-5
+Unauthorized transaction on my account. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-5
+"Unauthorized transaction on my account. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-5
+Unauthorized transaction on my account. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-5
+Unauthorized transaction on my account. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-5
+Unauthorized transaction on my account. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-5
+Unauthorized transaction on my account. Please help me soon. I am requesting an update.,security,medium,neutral,security-5
+Unauthorized transaction on my account. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-5
+Unauthorized transaction on my account. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-5
+Unauthorized transaction on my account. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-5
+Unauthorized transaction on my account. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-5
+Unauthorized transaction on my account. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-5
+Unauthorized transaction on my account. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-5
+Unauthorized transaction on my account. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-5
+Unauthorized transaction on my account. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-5
+Personal data exposed in a message. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-6
+"Personal data exposed in a message. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-6
+Personal data exposed in a message. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-6
+"Personal data exposed in a message. When convenient, please advise. I am requesting an update.",security,low,neutral,security-6
+Personal data exposed in a message. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-6
+"Personal data exposed in a message. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-6
+Personal data exposed in a message. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-6
+Personal data exposed in a message. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-6
+Personal data exposed in a message. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-6
+Personal data exposed in a message. Please help me soon. I am requesting an update.,security,medium,neutral,security-6
+Personal data exposed in a message. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-6
+Personal data exposed in a message. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-6
+Personal data exposed in a message. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-6
+Personal data exposed in a message. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-6
+Personal data exposed in a message. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-6
+Personal data exposed in a message. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-6
+Personal data exposed in a message. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-6
+Personal data exposed in a message. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-6
+Remove an unfamiliar active session. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-7
+"Remove an unfamiliar active session. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-7
+Remove an unfamiliar active session. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-7
+"Remove an unfamiliar active session. When convenient, please advise. I am requesting an update.",security,low,neutral,security-7
+Remove an unfamiliar active session. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-7
+"Remove an unfamiliar active session. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-7
+Remove an unfamiliar active session. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-7
+Remove an unfamiliar active session. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-7
+Remove an unfamiliar active session. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-7
+Remove an unfamiliar active session. Please help me soon. I am requesting an update.,security,medium,neutral,security-7
+Remove an unfamiliar active session. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-7
+Remove an unfamiliar active session. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-7
+Remove an unfamiliar active session. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-7
+Remove an unfamiliar active session. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-7
+Remove an unfamiliar active session. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-7
+Remove an unfamiliar active session. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-7
+Remove an unfamiliar active session. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-7
+Remove an unfamiliar active session. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-7
+Two factor authentication stopped working. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-8
+"Two factor authentication stopped working. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-8
+Two factor authentication stopped working. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-8
+"Two factor authentication stopped working. When convenient, please advise. I am requesting an update.",security,low,neutral,security-8
+Two factor authentication stopped working. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-8
+"Two factor authentication stopped working. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-8
+Two factor authentication stopped working. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-8
+Two factor authentication stopped working. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-8
+Two factor authentication stopped working. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-8
+Two factor authentication stopped working. Please help me soon. I am requesting an update.,security,medium,neutral,security-8
+Two factor authentication stopped working. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-8
+Two factor authentication stopped working. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-8
+Two factor authentication stopped working. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-8
+Two factor authentication stopped working. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-8
+Two factor authentication stopped working. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-8
+Two factor authentication stopped working. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-8
+Two factor authentication stopped working. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-8
+Two factor authentication stopped working. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-8
+Suspicious link sent by unknown sender. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-9
+"Suspicious link sent by unknown sender. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-9
+Suspicious link sent by unknown sender. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-9
+"Suspicious link sent by unknown sender. When convenient, please advise. I am requesting an update.",security,low,neutral,security-9
+Suspicious link sent by unknown sender. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-9
+"Suspicious link sent by unknown sender. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-9
+Suspicious link sent by unknown sender. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-9
+Suspicious link sent by unknown sender. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-9
+Suspicious link sent by unknown sender. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-9
+Suspicious link sent by unknown sender. Please help me soon. I am requesting an update.,security,medium,neutral,security-9
+Suspicious link sent by unknown sender. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-9
+Suspicious link sent by unknown sender. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-9
+Suspicious link sent by unknown sender. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-9
+Suspicious link sent by unknown sender. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-9
+Suspicious link sent by unknown sender. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-9
+Suspicious link sent by unknown sender. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-9
+Suspicious link sent by unknown sender. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-9
+Suspicious link sent by unknown sender. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-9
+Someone changed my account recovery details. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-10
+"Someone changed my account recovery details. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-10
+Someone changed my account recovery details. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-10
+"Someone changed my account recovery details. When convenient, please advise. I am requesting an update.",security,low,neutral,security-10
+Someone changed my account recovery details. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-10
+"Someone changed my account recovery details. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-10
+Someone changed my account recovery details. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-10
+Someone changed my account recovery details. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-10
+Someone changed my account recovery details. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-10
+Someone changed my account recovery details. Please help me soon. I am requesting an update.,security,medium,neutral,security-10
+Someone changed my account recovery details. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-10
+Someone changed my account recovery details. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-10
+Someone changed my account recovery details. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-10
+Someone changed my account recovery details. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-10
+Someone changed my account recovery details. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-10
+Someone changed my account recovery details. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-10
+Someone changed my account recovery details. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-10
+Someone changed my account recovery details. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-10
+Report a vulnerability in the website. There is no rush; I can wait. I appreciate your assistance.,security,low,positive,security-11
+"Report a vulnerability in the website. When convenient, please advise. Thank you for the excellent support so far.",security,low,positive,security-11
+Report a vulnerability in the website. There is no rush; I can wait. Please provide the next steps.,security,low,neutral,security-11
+"Report a vulnerability in the website. When convenient, please advise. I am requesting an update.",security,low,neutral,security-11
+Report a vulnerability in the website. There is no rush; I can wait. This experience has been disappointing.,security,low,negative,security-11
+"Report a vulnerability in the website. When convenient, please advise. I am very frustrated with this situation.",security,low,negative,security-11
+Report a vulnerability in the website. I need assistance by tomorrow. I appreciate your assistance.,security,medium,positive,security-11
+Report a vulnerability in the website. Please help me soon. Thank you for the excellent support so far.,security,medium,positive,security-11
+Report a vulnerability in the website. I need assistance by tomorrow. Please provide the next steps.,security,medium,neutral,security-11
+Report a vulnerability in the website. Please help me soon. I am requesting an update.,security,medium,neutral,security-11
+Report a vulnerability in the website. I need assistance by tomorrow. This experience has been disappointing.,security,medium,negative,security-11
+Report a vulnerability in the website. Please help me soon. I am very frustrated with this situation.,security,medium,negative,security-11
+Report a vulnerability in the website. Urgent: I cannot continue my work. I appreciate your assistance.,security,high,positive,security-11
+Report a vulnerability in the website. This must be investigated immediately. Thank you for the excellent support so far.,security,high,positive,security-11
+Report a vulnerability in the website. Urgent: I cannot continue my work. Please provide the next steps.,security,high,neutral,security-11
+Report a vulnerability in the website. This must be investigated immediately. I am requesting an update.,security,high,neutral,security-11
+Report a vulnerability in the website. Urgent: I cannot continue my work. This experience has been disappointing.,security,high,negative,security-11
+Report a vulnerability in the website. This must be investigated immediately. I am very frustrated with this situation.,security,high,negative,security-11

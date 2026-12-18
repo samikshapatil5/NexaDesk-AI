@@ -1,0 +1,1 @@
+Refund requests are reviewed within five business days. Customers should provide their invoice number. Never request a full card number or password. For login issues, use the password reset link and check the registered email inbox. For application crashes, record the error message and application version and escalate to technical support if the issue persists.

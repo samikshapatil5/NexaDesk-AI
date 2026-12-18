@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How long is refund review?",
+    "source": "billing.txt"
+  },
+  {
+    "question": "My card was charged twice, what details are required?",
+    "source": "billing.txt"
+  },
+  {
+    "question": "How can I reset my password?",
+    "source": "account.txt"
+  },
+  {
+    "question": "My verification link expired.",
+    "source": "account.txt"
+  },
+  {
+    "question": "What should I collect when the app crashes?",
+    "source": "technical.txt"
+  },
+  {
+    "question": "My website is slow.",
+    "source": "technical.txt"
+  },
+  {
+    "question": "Courier tracking is stuck for two days.",
+    "source": "delivery.txt"
+  },
+  {
+    "question": "How do I report a damaged parcel?",
+    "source": "delivery.txt"
+  },
+  {
+    "question": "How do I cancel my plan?",
+    "source": "subscription.txt"
+  },
+  {
+    "question": "When does my trial end?",
+    "source": "subscription.txt"
+  },
+  {
+    "question": "Unfamiliar sign in detected.",
+    "source": "security.txt"
+  },
+  {
+    "question": "What should I do about an unauthorized transaction?",
+    "source": "security.txt"
+  }
+]

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+sentence-transformers
+faiss-cpu
+scikit-learn
+pandas
+pypdf
+python-docx
+google-genai
+python-dotenv
+
+httpx
+pytest

@@ -1,0 +1,2 @@
+NexaDesk demo company: technical support.
+If the product app crashes, restart it and install the latest stable update. Record the device type, operating system, app version and exact error message. For slow web pages, test an alternate browser and network. Report persistent issues to technical support with a screenshot or a sanitized log. Do not include secret keys or passwords in logs.

@@ -1,0 +1,2 @@
+NexaDesk demo company: billing and payment policy.
+If a payment fails but funds were deducted, the customer may request a refund review. Refund requests are reviewed within five business days; this is a review target, not a guaranteed refund completion date. Customers should provide an invoice number or transaction reference. Duplicate payments can be investigated after transaction verification. Never request an OTP, password, CVV or complete payment card details. Corrected invoices can be requested through the billing team by supplying the invoice identifier.

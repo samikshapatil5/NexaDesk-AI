@@ -1,0 +1,2 @@
+NexaDesk demo company: account access.
+Customers who forget their password should use the Forgot Password option on the product login page and check their registered email inbox and spam folder. If their verification link expired, request another link. For email changes or account deletion, contact the account support team for identity verification. Never send passwords in support messages. The customer support application itself does not implement the described product's password-reset service.

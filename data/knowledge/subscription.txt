@@ -1,0 +1,2 @@
+NexaDesk demo company: subscriptions.
+A customer can request cancellation of their subscription before the next renewal. Annual and monthly plan changes depend on the remaining subscription period. Contact subscription support with the account reference. A trial ends at the date shown in account settings. Cancellation does not automatically guarantee a refund; billing reviews applicable refund requests.

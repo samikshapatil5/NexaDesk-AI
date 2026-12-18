@@ -1,0 +1,2 @@
+NexaDesk demo company: security.
+Report unauthorized transactions or unfamiliar sign-ins immediately to security support. Revoke unknown sessions through the product's account security page if available, and change the account password using a trusted device. Never share OTPs or private recovery codes. Security issues should be escalated to a human specialist. Do not promise that an account is secured until a specialist verifies the incident.
